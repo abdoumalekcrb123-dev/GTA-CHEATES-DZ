@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090909"><title>لوحة الإدارة | GTA CHEATS DZ</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="admin.css"></head>
+<body><div class="topline"></div><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">GTA</span><span class="brand-name">CHEATS <b>DZ</b></span></a><a class="back-link" href="index.html">العودة للموقع ↩</a></header>
+<main class="admin-wrap"><div class="admin-heading"><span class="eyebrow">PRIVATE AREA</span><h1>لوحة <em>التحكم</em></h1><p>إدارة أكواد GTA المنشورة في الموقع.</p></div>
+<section class="admin-panel" id="loginPanel"><h2>دخول المالك</h2><p class="muted">سجّل الدخول بحساب Firebase Authentication المصرّح به.</p><form id="loginForm"><label>البريد الإلكتروني<input type="email" id="email" required autocomplete="username"></label><label>كلمة المرور<input type="password" id="password" required autocomplete="current-password"></label><button class="primary-btn" type="submit">تسجيل الدخول</button></form><p class="form-message" id="loginMessage"></p></section>
+<section class="admin-panel" id="dashboard" hidden><div class="dash-top"><div><h2>إضافة كود جديد</h2><p class="muted" id="userLabel"></p></div><button id="logoutBtn" class="secondary-btn">تسجيل الخروج</button></div>
+<form id="codeForm" class="code-form">
+<label>اسم الكود<input id="title" required placeholder="مثال: استعادة الصحة"></label>
+<label>اللعبة<select id="game"><option>GTA V</option><option>GTA IV</option><option>GTA San Andreas</option><option>GTA Vice City</option><option>GTA III</option><option>GTA VI</option><option>GTA Liberty City Stories</option><option>GTA Vice City Stories</option><option>GTA 1</option><option>GTA 2</option></select></label>
+<label>الجهاز<select id="device"><option>PlayStation</option><option>Xbox</option><option>PC</option><option>Mobile</option></select></label>
+<label>التصنيف<select id="category"><option value="health">الصحة والدرع</option><option value="weapons">الأسلحة</option><option value="vehicles">المركبات</option><option value="world">العالم والشرطة</option></select></label>
+<label class="wide">الكود / تسلسل الأزرار<textarea id="code" required rows="3" placeholder="اكتب الكود كما يظهر داخل اللعبة"></textarea></label>
+<label class="wide">ملاحظة أو إصدار اللعبة<input id="note" placeholder="مثال: PS3 / PS4 — أدخل أثناء اللعب"></label>
+<label class="check-label"><input type="checkbox" id="published" checked> نشر الكود مباشرة بعد الحفظ</label>
+<button class="primary-btn" type="submit">حفظ الكود</button>
+</form><p class="form-message" id="saveMessage"></p>
+<div class="admin-list-head"><h2>الأكواد المضافة</h2><span id="adminCount"></span></div><div id="adminList" class="admin-list"></div>
+</section><div class="admin-warning">تنبيه أمني: لا تضع كلمة مرور أو مفاتيح سرية في ملفات الموقع. حماية الكتابة تتم بقواعد Firestore وحساب Firebase المصرّح به.</div></main>
+<div class="toast" id="toast"></div><script type="module" src="admin.js"></script></body></html>

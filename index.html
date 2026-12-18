@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="GTA CHEATS DZ - أكواد الغش لجميع أجزاء Grand Theft Auto والأجهزة.">
+<title>GTA CHEATS DZ</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline"></div>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">GTA</span><span class="brand-name">CHEATS <b>DZ</b></span></a>
+  <nav class="desktop-nav"><a href="#games">الألعاب</a><a href="#codes">الأكواد</a><a href="#about">حول الموقع</a></nav>
+  <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+</header>
+<nav class="mobile-nav" id="mobileNav"><a href="#games">الألعاب</a><a href="#codes">الأكواد</a><a href="#about">حول الموقع</a></nav>
+<main>
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow"><i></i> مكتبة أكواد GTA</span>
+ <h1>تحكّم في عالم <em>GTA</em><br>بكود واحد.</h1>
+ <p>اكتشف أكواد الغش، اختصارات الأزرار وأرقام الهاتف لأجزاء Grand Theft Auto، مرتبة حسب اللعبة والجهاز.</p>
+ <a class="primary-btn" href="#codes">اكتشف الأكواد <span>←</span></a></div>
+ <div class="hero-art" aria-hidden="true"><div class="art-ring"></div><div class="art-cross">✕</div><div class="art-word">CHEAT<br><b>MODE</b></div><div class="art-tag">LOS SANTOS • VICE CITY • LIBERTY CITY</div></div>
+</section>
+<section class="stats">
+ <div><strong id="codeCount">—</strong><span>كود منشور</span></div><div><strong>9+</strong><span>أجزاء GTA</span></div><div><strong>4</strong><span>عائلات أجهزة</span></div>
+</section>
+<section class="section" id="games">
+ <div class="section-heading"><div><span class="eyebrow">اختر عالمك</span><h2>أجزاء GTA</h2></div><span class="section-note">اختر اللعبة لعرض أكوادها</span></div>
+ <div class="game-grid" id="gameGrid">
+  <button class="game-tile active" data-game="all"><span class="game-number">ALL</span><b>جميع الألعاب</b><small>كل الأكواد</small></button>
+  <button class="game-tile" data-game="GTA V"><span class="game-number">V</span><b>GTA V</b><small>Los Santos</small></button>
+  <button class="game-tile" data-game="GTA IV"><span class="game-number">IV</span><b>GTA IV</b><small>Liberty City</small></button>
+  <button class="game-tile" data-game="GTA San Andreas"><span class="game-number">SA</span><b>San Andreas</b><small>San Andreas</small></button>
+  <button class="game-tile" data-game="GTA Vice City"><span class="game-number">VC</span><b>Vice City</b><small>Vice City</small></button>
+  <button class="game-tile" data-game="GTA III"><span class="game-number">III</span><b>GTA III</b><small>Liberty City</small></button>
+  <button class="game-tile" data-game="GTA VI"><span class="game-number">VI</span><b>GTA VI</b><small>قريباً / غير متاح</small></button>
+  <button class="game-tile" data-game="other"><span class="game-number">+</span><b>أجزاء أخرى</b><small>LCS • VCS • GTA 1/2</small></button>
+ </div>
+</section>
+<section class="section codes-section" id="codes">
+ <div class="section-heading"><div><span class="eyebrow">قاعدة الأكواد</span><h2>ابحث عن الكود</h2></div><span class="section-note">تظهر التحديثات الجديدة تلقائياً</span></div>
+ <div class="filters">
+  <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="ابحث: صحة، أسلحة، سيارة..." autocomplete="off"></label>
+  <select id="deviceFilter" aria-label="تصفية حسب الجهاز"><option value="all">كل الأجهزة</option><option value="PlayStation">PlayStation</option><option value="Xbox">Xbox</option><option value="PC">PC</option><option value="Mobile">الهاتف</option></select>
+  <select id="categoryFilter" aria-label="تصفية حسب النوع"><option value="all">كل التصنيفات</option><option value="health">الصحة والدرع</option><option value="weapons">الأسلحة</option><option value="vehicles">المركبات</option><option value="world">العالم والشرطة</option></select>
+ </div>
+ <div class="results-line"><span id="resultsText">جاري تحميل الأكواد...</span><button id="resetBtn" class="reset-btn">إعادة ضبط الفلاتر ↺</button></div>
+ <div class="code-list" id="codeList"></div>
+ <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>ما لقيناش نتائج</h3><p>جرّب كلمة أخرى أو بدّل الجهاز واللعبة.</p></div>
+ <p class="database-note" id="connectionNote">يتم تحميل الأكواد المنشورة من قاعدة البيانات.</p>
+</section>
+<section class="notice"><div class="notice-icon">!</div><div><b>معلومة مهمة حول GTA VI</b><p>لن نعرض أكواداً غير مؤكدة. ستتم إضافة أكواد GTA VI بعد توفرها والتحقق منها، مع فصل أكواد كل منصة.</p></div></section>
+<section class="section about" id="about"><span class="eyebrow">GTA CHEATS DZ</span><h2>كل الأكواد في مكان واحد.</h2><p>موقع جماهيري مستقل من محبي GTA. تختلف الأكواد حسب إصدار اللعبة والمنصة، وبعضها قد يعطّل الإنجازات أو الجوائز خلال جلسة اللعب.</p></section>
+</main>
+<footer><a class="brand small-brand" href="#"><span class="brand-mark">GTA</span><span class="brand-name">CHEATS <b>DZ</b></span></a><span>© <span id="year"></span> GTA CHEATS DZ</span><span>موقع مستقل، غير تابع لـ Rockstar Games.</span></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body></html>
